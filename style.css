@@ -325,3 +325,161 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   height: 100%;
   border: none;
 }
+
+/* PROCESS GALLERIES */
+
+.gallery.process-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  margin: 24px 0 40px;
+}
+
+.process-gallery figure {
+  flex: 0 1 calc((100% - 20px) / 2);
+  min-width: 0;
+  margin: 0;
+}
+
+.process-gallery button {
+  display: block;
+  width: 100%;
+}
+
+.process-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.process-gallery figcaption {
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Three cards per row */
+.process-gallery.cards figure {
+  flex-basis: calc((100% - 40px) / 3);
+}
+
+/* Centered individual images */
+.process-gallery.single figure {
+  flex-basis: 100%;
+  max-width: 750px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .process-gallery figure,
+  .process-gallery.cards figure,
+  .process-gallery.single figure {
+    flex-basis: 100%;
+  }
+}
+
+.process-gallery.single figure {
+  flex-basis: 100%;
+  max-width: 750px;
+}
+
+
+/* Cavity mapping image size */
+.process-gallery.single.cavity figure {
+  max-width: 400px;
+}
+
+/* Board game research layout */
+.process-gallery.research figure {
+  flex: 0 1 auto;
+  max-width: 100%;
+}
+
+.process-gallery.research button {
+  width: auto;
+  margin: 0 auto;
+}
+
+.process-gallery.research img {
+  height: 280px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .process-gallery.research img {
+    height: auto;
+    max-height: 280px;
+  }
+}
+
+
+/* Object fabrication images */
+.process-gallery.fabrication {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.process-gallery.fabrication figure {
+  flex: 0 1 auto;
+  max-width: 100%;
+}
+
+.process-gallery.fabrication button {
+  width: auto;
+  margin: 0 auto;
+}
+
+.process-gallery.fabrication img {
+  height: 380px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .process-gallery.fabrication img {
+    height: auto;
+    max-height: 380px;
+  }
+}
+
+
+/* Final project gallery */
+.gallery.final-gallery {
+  display: grid;
+  grid-template-columns: 1.7fr 1.3fr 0.75fr 0.75fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.final-gallery figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.final-gallery img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+}
+
+.final-gallery figcaption {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .gallery.final-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .final-gallery img {
+    height: 240px;
+  }
+}
